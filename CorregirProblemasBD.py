@@ -9,7 +9,6 @@ db = client["yelp"]
 
 # Probar consulta
 business_collection = db["business"]
-#print(business_collection.find_one())  # Verifica si se puede acceder a los datos
 
 def normalize_categories():
     business_collection = db["business"]

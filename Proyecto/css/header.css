@@ -1,0 +1,18 @@
+
+.custom-navbar .navbar-brand, .custom-navbar .nav-link {
+    color: #ffffff;
+  
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+ .navbar, .collapse {
+    background-color:  #3c7494  ;
+}
+
+.custom-navbar .nav-link{
+    font-weight: bold;
+}

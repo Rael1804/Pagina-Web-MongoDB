@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/Usuario.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="header"></div>
+    <div id="loading" class="loading" style="display:none;">
+        <div class="loader"></div>
+        <div class="spinner-border" role="status">
+            <span class="visually-hidden">Cargando...</span>
+        </div>
+        <p>Eliminando...</p>
+    </div>
+
+    <div id="content" class="container my-5">
+        <div class="row">
+            <div class="col-md-3 text-center">
+                <div class="profile-image">
+                    <img id="profile-image" src="images/Usuario.png" alt="Usuario" class="img-fluid rounded-circle">
+                </div>
+                <button id="delete-btn" class="delete-btn btn btn-link" title="Eliminar imagen de perfil">
+                    <i class="fas fa-trash-alt"></i>
+                </button>
+            </div>
+            <div class="col-md-9">
+                <h2 class="user-name">Nombre del Usuario</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="info-text">Amigos: <span class="badge ">100</span><button id="view-friends-btn"
+                                class="btn btn-link p-0" title="Ver amigos">
+                                <i class="fas fa-eye"></i> 
+                            </button>
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="info-text">Reviews: <span class="badge ">50</span></p>
+                    </div>
+                </div>
+                <h3>Información</h3>
+                <div class="row">
+                    <div class="col-md-3 text-center">
+                        <p>Fans</p>
+                        <div class="info-box">100</div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <p>Cool</p>
+                        <div class="info-box">90</div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <p>Funny</p>
+                        <div class="info-box">80</div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <p>Useful</p>
+                        <div class="info-box">70</div>
+                    </div>
+                </div>
+                <div class="ratings text-center">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-number">100</span>
+                </div>
+                <button class="btn btn-secondary mt-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#moreInfo" aria-expanded="false" aria-controls="moreInfo">
+                    Más Info
+                </button>
+                <div class="collapse" id="moreInfo">
+                    <div class="card card-body mt-3">
+                        <h4>Más Información</h4>
+                        <div id="compliments-info">  
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+    <script src="Funciones/Usuario.js"></script>
+    <script src="Funciones/Header.js"></script>
+    <script src="Funciones/Footer.js"></script>
+ 
+</body>
+
+</html>
